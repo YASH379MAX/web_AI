@@ -1,0 +1,10 @@
+flask
+flask-cors
+gunicorn
+numpy
+scikit-learn
+joblib
+librosa
+soundfile
+audioread
+ffmpeg-python
